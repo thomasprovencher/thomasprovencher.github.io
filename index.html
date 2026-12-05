@@ -1,167 +1,34 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thomas Provencher – Portfolio</title>
-  <meta name="description" content="Portfolio de Thomas Provencher, designer de mode : Anamnesis, Segment iter et Advanced Pattern.">
-  <meta name="theme-color" content="#e8ecf0">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a629b'/><text x='16' y='22' font-size='15' font-family='Arial Black,sans-serif' text-anchor='middle' fill='white'>TP</text></svg>">
-
-  <!-- Syne ExtraBold echoes the wide titles in the portfolio; Cabin matches its humanist body text -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500&family=Syne:wght@800&display=swap" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thomas Provencher – Fashion Portfolio</title>
+  <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="collection-title.css">
 </head>
-<body>
+<body data-state="landing">
 
-  <!-- Section links: hidden until the pointer is over a section's images (see style.css) -->
-  <header class="section-links">
-    <a class="brand" href="#couverture">Thomas Provencher</a>
-    <nav aria-label="Sections du portfolio">
-      <ul>
-        <li><a href="#apropos">À propos</a></li>
-        <li><a href="#anamnesis">Anamnesis</a></li>
-        <li><a href="#segment-iter">Segment iter</a></li>
-        <li><a href="#advanced-pattern">Advanced Pattern</a></li>
-      </ul>
-    </nav>
+  <!-- 1. Landing: one background image + the designer's name -->
+  <header id="landing" class="view">
+    <img class="bg" src="assets/pres portfolio web.png" alt="">
+    <h1>Thomas Provencher</h1>
+    <button id="scroll-hint">Scroll down</button>
   </header>
 
-  <main>
-
-    <!-- 1. Landing: the cover spread (pages 2–3; page 1 of the PDF is blank) -->
-    <section class="landing" id="couverture">
-      <div class="spread">
-        <img src="images/page-02.webp" width="1500" height="1941" alt="Couverture du portfolio de Thomas Provencher : collage en demi-teintes d’une structure textile tendue.">
-        <img src="images/page-03.webp" width="1500" height="1941" alt="Suite de la couverture, avec le nom Thomas Provencher.">
-      </div>
-      <a class="scroll-hint" href="#sections" aria-label="Voir les sections">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-    </section>
-
-    <!-- 2. The disk: appears when scrolling past the landing. Each quarter links to a section.
-         --img is the page shown in the quarter, --pos picks which part of it is visible. -->
-    <section class="disk-page" id="sections">
-      <nav class="disk" aria-label="Sections du portfolio">
-        <a class="wedge wedge-top-right" href="#apropos" style="--img: url(images/page-05.webp); --pos: 50% 0%">
-          <span class="wedge-label">À propos</span>
-        </a>
-        <a class="wedge wedge-bottom-right" href="#anamnesis" style="--img: url(images/page-15.webp); --pos: 50% 50%">
-          <span class="wedge-label">Anamnesis</span>
-        </a>
-        <a class="wedge wedge-bottom-left" href="#segment-iter" style="--img: url(images/page-22.webp); --pos: 50% 100%">
-          <span class="wedge-label">Segment iter</span>
-        </a>
-        <a class="wedge wedge-top-left" href="#advanced-pattern" style="--img: url(images/page-36.webp); --pos: 50% 0%">
-          <span class="wedge-label">Advanced Pattern</span>
-        </a>
-        <span class="hub" aria-hidden="true"></span>
-      </nav>
-    </section>
-
-    <!-- 3. The sections. Each .spread is one two-page spread of the PDF: both pages always stay together. -->
-    <!-- À propos de moi (pages 4–5) -->
-    <section class="chapter" id="apropos">
-      <div class="spread">
-        <img src="images/page-04.webp" width="1500" height="1941" loading="lazy" alt="À propos de moi. Compétences : suite Adobe (Photoshop, Illustrator, Indesign), Clo3D, patron, couture.">
-        <img src="images/page-05.webp" width="1500" height="1941" loading="lazy" alt="Qui suis-je ? Je suis un designer qui explore le vêtement comme une forme en mouvement. Mon travail mélange volume, mémoire et tension entre le brut et le construit. Chaque pièce cherche un équilibre entre expérimentation et désirabilité. Portrait en noir et blanc de Thomas Provencher.">
-      </div>
-    </section>
-
-    <!-- Anamnesis, collection d’équipe (pages 6–19) -->
-    <section class="chapter" id="anamnesis">
-      <div class="spread">
-        <img src="images/page-06.webp" width="1500" height="1941" loading="lazy" alt="Anamnesis : titre manuscrit sur un collage de textiles plissés bleu nuit.">
-        <img src="images/page-07.webp" width="1500" height="1941" loading="lazy" alt="Suite du collage, avec bandes de papier déchiré gris et blanc.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-08.webp" width="1500" height="1941" loading="lazy" alt="Échantillons de tissus plissés à la main, teints en bleu et en ocre.">
-        <img src="images/page-09.webp" width="1500" height="1941" loading="lazy" alt="Page de livre sur la photographie avec notes manuscrites, photographies de danse, voiles de tissu et croquis de silhouette.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-10.webp" width="1500" height="1941" loading="lazy" alt="Collection d’équipe. Anamnesis s’inspire des yōkai, esprits liés à la nature et aux objets, en traduisant leur présence à travers des silhouettes abstraites, légères et organiques. La collection évoque à la fois la volatilité de ces entités et l’empreinte du temps grâce à des manipulations techniques et des formes naturelles. Épurée et ancrée dans une approche artisanale, elle met en valeur des plis travaillés et des matières en fibres naturelles pour refléter une esthétique pure et contemplative.">
-        <img src="images/page-11.webp" width="1500" height="1941" loading="lazy" alt="Collage de photographies d’atelier (teinture à la main), de pages de journal et d’une illustration de yōkai. En collaboration avec Florence Blier, Elena Salmieri, Jadève Fleurant.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-12.webp" width="1500" height="1941" loading="lazy" alt="Verger en hiver : branches mortes et neige, photographie en noir et blanc.">
-        <img src="images/page-13.webp" width="1500" height="1941" loading="lazy" alt="Deux modèles vêtus de blanc, assis dans un fauteuil au milieu du verger, image teintée de bleu.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-14.webp" width="1500" height="1941" loading="lazy" alt="Cette collection est spécialisée dans l’artisanat. Pour pousser cette approche jusqu’au bout, nous nous sommes creusé la tête afin d’utiliser des tissus et des teintures 100 % naturels. Nous avons également expérimenté des techniques de plis à la main sur la soie, ainsi que plusieurs procédés d’impression textile. Soie blanche plissée.">
-        <img src="images/page-15.webp" width="1500" height="1941" loading="lazy" alt="Pile d’échantillons de coton teints naturellement, avec étiquettes de test manuscrites, et papier teint rose.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-16.webp" width="1500" height="1941" loading="lazy" alt="Photographie en noir et blanc de modèles en tenues blanches teintes, dans un décor extérieur.">
-        <img src="images/page-17.webp" width="1500" height="1941" loading="lazy" alt="Détail d’un textile clair imprimé de motifs bruns.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-18.webp" width="1500" height="1941" loading="lazy" alt="Modèle en robe fluide tenant un foulard, et modèle agenouillé en blanc, dans un verger ; modèle assis en tenue blanche volumineuse avec un fichu jaune.">
-        <img src="images/page-19.webp" width="1500" height="1941" loading="lazy" alt="Modèle en veste et pantalon beiges tenant une raquette de tennis jaune dans l’embrasure d’une grange en bois.">
-      </div>
-    </section>
-
-    <!-- Segment iter, collection personnelle (pages 20–29) -->
-    <section class="chapter" id="segment-iter">
-      <div class="spread">
-        <img src="images/page-20.webp" width="1500" height="1941" loading="lazy" alt="Segment iter : titre sur un collage en demi-teintes d’une structure tendue.">
-        <img src="images/page-21.webp" width="1500" height="1941" loading="lazy" alt="Suite du collage, avec bandes bleues.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-22.webp" width="1500" height="1941" loading="lazy" alt="Pilote de Formule 1 casqué, mousquetons et circuit de course vu d’en haut, dans des tons vert fluo.">
-        <img src="images/page-23.webp" width="1500" height="1941" loading="lazy" alt="Volants de Formule 1 et monoplace dans des bandes vert fluo.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-24.webp" width="1500" height="1941" loading="lazy" alt="Collection personnelle. Segment iter capture l’idée d’une étape précise d’un parcours où l’on progresse, un moment où l’évolution devient visible. Cette collection explore ce passage en prenant ses inspirations de l’aérodynamisme de la Formule 1, du workwear et du vêtement technique. Cet amalgame de références crée un univers où performance, fonction et structure se rencontrent.">
-        <img src="images/page-25.webp" width="1500" height="1941" loading="lazy" alt="Roue de Formule 1 Pirelli en noir et blanc, avec bandes bleues.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-26.webp" width="1500" height="1941" loading="lazy" alt="Modèle aux cheveux blonds bouclés portant une veste matelassée gris clair, un col roulé bleu marine et un pantalon kaki aux poches découpées.">
-        <img src="images/page-27.webp" width="1500" height="1941" loading="lazy" alt="Le même look en plan plus éloigné, puis en détail du buste et du pantalon.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-28.webp" width="1500" height="1941" loading="lazy" alt="Looks techniques gris et vert fluo à cagoule, vus de face, de trois quarts et de profil, avec pantalons larges à empiècements bleu marine.">
-        <img src="images/page-29.webp" width="1500" height="1941" loading="lazy" alt="Look vu de dos : veste à bande verticale vert fluo et pantalon large.">
-      </div>
-    </section>
-
-    <!-- Advanced Pattern (pages 30–37) -->
-    <section class="chapter" id="advanced-pattern">
-      <div class="spread">
-        <img src="images/page-30.webp" width="1500" height="1941" loading="lazy" alt="Structure blanche en forme de pylône sur fond de photographie d’architecture.">
-        <img src="images/page-31.webp" width="1500" height="1941" loading="lazy" alt="Advanced Pattern : titre en lettres blanches.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-32.webp" width="1500" height="1941" loading="lazy" alt="Carnets de référence ouverts : silhouettes drapées en noir et blanc, planches de silhouettes et études de volume.">
-        <img src="images/page-33.webp" width="1500" height="1941" loading="lazy" alt="Livre sur la course automobile et croquis de volumes en ruban adhésif jaune sur des silhouettes.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-34.webp" width="1500" height="1941" loading="lazy" alt="Advanced Pattern Making est un programme offert par Ligne de Fuite, axé sur l’exploration de différents processus de création et l’expérimentation des formes et du mouvement dans le vêtement. Dans ce cadre, mon objectif était de concevoir une pièce, ou un look, dont la versatilité constituait le cœur de la démarche. Photographie en noir et blanc d’un mannequin en cape à capuche. En bas, vues d’une pièce blanche sculptée sur mannequin.">
-        <img src="images/page-35.webp" width="1500" height="1941" loading="lazy" alt="Détail d’un haut blanc drapé. En bas, vues d’une pièce blanche sculptée sur mannequin, dans l’atelier.">
-      </div>
-
-      <div class="spread">
-        <img src="images/page-36.webp" width="1500" height="1941" loading="lazy" alt="Deux modèles en cagoule et tenues volumineuses blanche et beige.">
-        <img src="images/page-37.webp" width="1500" height="1941" loading="lazy" alt="Modèle en cagoule et tenue blanche volumineuse, répété en léger décalage.">
-      </div>
-    </section>
-
+  <!-- 2. Disk: one wedge per section, built by script.js -->
+  <main id="disk" class="view">
+    <img class="bg" src="assets/landing disk 2.png" alt="">
+    <div id="disk-wrap">
+      <div id="disk-ring"></div>
+    </div>
+    <p id="disk-label" class="collection-title"></p>
   </main>
+
+  <!-- 3. Section: slides are built by script.js when a wedge is clicked -->
+  <button id="back">Back to disk</button>
+  <article id="section"></article>
 
   <script src="script.js"></script>
 </body>

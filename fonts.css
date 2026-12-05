@@ -1,0 +1,19 @@
+/* All @font-face rules live here. Put the font files in the fonts/ folder.
+   If a file is missing, the browser quietly falls back to the next font. */
+
+/* Site-wide default font (designer name, buttons...) */
+@font-face {
+  font-family: "Stretch Pro";
+  src: local("Stretch Pro"),
+       url("fonts/StretchPro.woff2") format("woff2"),
+       url("fonts/StretchPro.otf") format("opentype");
+  font-display: swap;
+}
+
+/* FONT PLACEHOLDERS, one per collection (used for the name shown on the disk).
+   To change one: swap the file in fonts/ (and the file name below), and if you
+   rename the family, use the same name in the `font` field of that collection in script.js. */
+@font-face { font-family: "Satoshi-Black"; src: url("fonts/Satoshi-Black.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "island-moments-latin-400-normal"; src: url("fonts/island-moments-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "impact"; src: url("fonts/impact.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Alpino-Regular"; src: url("fonts/Alpino-Regular.woff2") format("woff2"); font-display: swap; }

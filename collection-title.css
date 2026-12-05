@@ -1,0 +1,30 @@
+/* Collection title component: the name shown on the disk page for the highlighted sector.
+   Use class="collection-title" on the element. script.js fills in the text, the corner
+   (data-corner) and the collection's font (family, weight, --font-scale).
+   Change the look with the variables below. */
+
+.collection-title {
+  --title-size: clamp(1.5rem, 5vw, 4rem);   /* before the collection's fontScale is applied */
+  --title-color: #fff;
+  --title-letter-spacing: 0;
+  --title-transform: none;                  /* none | uppercase | lowercase | capitalize */
+  --title-shadow: 0 2px 24px rgba(0, 0, 0, 0.5);   /* keeps it readable over the disk background */
+  --title-margin: 1.5rem;                   /* distance from the screen edges */
+  --title-max-width: 45vw;
+
+  position: absolute;
+  max-width: var(--title-max-width);
+  font-size: calc(var(--title-size) * var(--font-scale, 1));
+  font-weight: 300;
+  color: var(--title-color);
+  letter-spacing: var(--title-letter-spacing);
+  text-transform: var(--title-transform);
+  text-shadow: var(--title-shadow);
+  pointer-events: none;
+}
+
+/* which screen corner it sits in (set by script.js) */
+.collection-title[data-corner^="top"]    { top: calc(var(--title-margin) + env(safe-area-inset-top)); }
+.collection-title[data-corner^="bottom"] { bottom: calc(var(--title-margin) + env(safe-area-inset-bottom)); }
+.collection-title[data-corner$="left"]   { left: var(--title-margin);  text-align: left; }
+.collection-title[data-corner$="right"]  { right: var(--title-margin); text-align: right; }
