@@ -9,7 +9,7 @@ const SECTIONS = [
     fontWeight: 500,   // 100-900 (only works if the font file has that weight)
     fontScale: 1.8,      // size multiplier: 1 = normal, 1.2 = 20% bigger. Use it to make fonts look equally large
     preview: "assets/collection-1/preview anamnesis.png",   // image shown on the disk
-    titleBg: "assets/collection-1/page prés anamnesis.png",  // slide 1: background...
+    titleBg: "assets/collection-1/page prés anamnesis.webp",  // slide 1: background...
     titleImg: "",     //          ...and centered title png
     texts: [                                       //          ...and its texts. Each one is EITHER:
       // page: the page (background image) the text goes over: 1 = title page, 2 = the textBg page,
@@ -40,7 +40,7 @@ const SECTIONS = [
     fontWeight: 400,   // 100-900 (only works if the font file has that weight)
     fontScale: 1,      // size multiplier: 1 = normal, 1.2 = 20% bigger. Use it to make fonts look equally large
     preview: "assets/collection-2/preview segment.png",
-    titleBg: "assets/collection-2/page pres perso web.png",
+    titleBg: "assets/collection-2/page pres perso web.webp",
     titleImg: "assets/collection-2/text pres perso.png",
     texts: [                                       //          ...and its texts. Each one is EITHER:
       // page: the page (background image) the text goes over: 1 = title page, 2 = the textBg page,
@@ -64,7 +64,7 @@ const SECTIONS = [
     fontWeight: 400,   // 100-900 (only works if the font file has that weight)
     fontScale: 0.8,      // size multiplier: 1 = normal, 1.2 = 20% bigger. Use it to make fonts look equally large
     preview: "assets/collection-3/preview versa.png",
-    titleBg: "assets/collection-3/page pres advanced pattern web.png",
+    titleBg: "assets/collection-3/page pres advanced pattern web.webp",
     titleImg: "",
     texts: [                                       //          ...and its texts. Each one is EITHER:
       // page: the page (background image) the text goes over: 1 = title page, 2 = the textBg page,
@@ -320,7 +320,7 @@ document.documentElement.addEventListener("mouseleave", () => (pointer = null));
    4. SECTION – title slide, text slide, then plain image slides
    ========================================================= */
 function background(src) {
-  return `<img class="bg" src="${src}" alt="" loading="lazy" decoding="async">`;
+  return `<img class="bg" src="${src}" alt="" loading="" decoding="async">`;
 }
 
 // one entry of `texts`: text written in script.js, placed over its page
